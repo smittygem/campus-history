@@ -36,9 +36,9 @@ By the 1970s, so many people were coming to games that UNM had to turn fans away
 
 When the Lobos make a big play, it can get loud enough that you can barely hear the person sitting next to you.
 
-![UNM men’s basketball players pose with the Rio Grande Rivalry plaque on the court at The Pit](https://image.abqjournal.com/3175627.webp?croph=100.00&cropw=100.00&format=jpg&height=644&imageId=3175627&width=960&x=0.00&y=0.00)
+![Fans light up The Pit with their phones during a UNM basketball game](https://image.abqjournal.com/3007227.webp?format=jpg&height=640&imageId=3007227&width=960)
 
-*UNM celebrates its win over New Mexico State at The Pit on December 5, 2026. Photo by Mike Sandoval, Albuquerque Journal.*
+*Fans light up The Pit during UNM’s game against George Washington on March 22, 2026. Photo by Mike Sandoval, Albuquerque Journal.*
 
 ## The Final Four at The Pit
 
@@ -53,7 +53,11 @@ The Pit underwent major renovations in 2010. These improvements included updated
 Today, The Pit continues to host UNM basketball games. It remains an important landmark for the university and the Albuquerque community.
 
 
-## Archival and General Sources
+## Sources
+{: .essay-sources-heading}
+
+**Archival and General Sources**
+{: #archival-and-general-sources .essay-source-label}
 
 - [“The UNM Arena Expands…”](https://www.usmodernist.org/AIANM/AIANM-1976-11-12.pdf#page=11) *New Mexico Architecture*, November–December 1976, pp. 10–14. Digitized by USModernist.
 - [“Wolfpack Upsets Cougars for Men’s Championship.”](https://ncaanewsarchive.s3.amazonaws.com/1983/19830406.pdf#page=3) *The NCAA News*, April 6, 1983, p. 3.
@@ -65,12 +69,13 @@ Today, The Pit continues to host UNM basketball games. It remains an important l
 - *The Guide to New Mexico Architecture*. [“UNM Dreamstyle Arena (‘The Pit’).”](https://nmarchitectureguide.org/2020/07/27/unm-dreamstyle-arena-the-pit/) July 27, 2020.
 
 
-## Photo Credits
+**Photo Credits**
+{: #photo-credits .essay-source-label}
 
 - Ray Cary, *Albuquerque Journal*. [University Arena excavation](https://www.abqjournal.com/opinion/progress-and-protest-in-new-mexico/3013878), July 1966.
 - UNM UCAM Newsroom. [*The Pit 1966*](https://news.unm.edu/file?fid=583f10592cfac21ebd85e59f), 1966.
 - Camerafiend. [*The Pit UNM 2003*](https://commons.wikimedia.org/wiki/File:The_Pit_UNM_2003.jpg), June 22, 2003. Wikimedia Commons, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/).
-- Mike Sandoval, *Albuquerque Journal*. [UNM with the Rio Grande Rivalry plaque](https://www.abqjournal.com/sports/emptying-the-notebook-hudsons-double-double-helped-snap-rivalry-skid-vs-physical-aggies/3175623), December 5, 2026.
+- Mike Sandoval, *Albuquerque Journal*. [Fans light up The Pit during UNM–George Washington](https://www.abqjournal.com/sports/unm-revs-up-in-the-second-half-and-rolls-past-george-washington-in-the-nit/3006972), March 22, 2026.
 
 <style>
 .page-wrap .container > :is(p, ul, ol, figure) {
@@ -83,5 +88,16 @@ Today, The Pit continues to host UNM basketball games. It remains an important l
 
 .page-header-eyebrow {
   border-top-color: #ba0c2f;
+}
+
+.page-wrap .container > h2.essay-sources-heading {
+  border-left: 0;
+  padding-left: 0;
+  font-size: 1.5rem;
+}
+
+.page-wrap .container > p.essay-source-label {
+  font-size: 1rem;
+  margin-bottom: 0.25rem;
 }
 </style>
