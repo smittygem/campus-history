@@ -1,6 +1,6 @@
 ---
 
-title: The Pit
+title: How The Pit Became The Pit
 author: Gemma Gabriella Smith
 category: Athletics                 
 header-image: the-pit.png   
