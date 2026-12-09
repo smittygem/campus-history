@@ -36,7 +36,7 @@ By the 1970s, so many people were coming to games that UNM had to turn fans away
 
 When the Lobos make a big play, it can get loud enough that you can barely hear the person sitting next to you.
 
-## National Recognition and Athletic Achievement
+## The Final Four at The Pit
 
 The Pit was expanded in 1975 to accommodate more spectators. In 1983, it hosted the NCAA Men's Basketball Final Four.
 
