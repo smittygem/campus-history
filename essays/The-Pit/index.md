@@ -36,7 +36,7 @@ By the 1970s, so many people were coming to games that UNM had to turn fans away
 
 When the Lobos make a big play, it can get loud enough that you can barely hear the person sitting next to you.
 
-![Red and white confetti falls over people gathered on the basketball court at The Pit](https://d3fphkxyf5o5bm.cloudfront.net/image-resize/format%3Dwebp%2Cw%3D720/QwRY54Li1HMwD7oNfpaRURFDLCfQKtRRteEe99lgiG){: .pit-confetti-photo}
+![Red and white confetti falls over people gathered on the basketball court at The Pit](pit-confetti-2025.jpg)
 
 *Red and white confetti falls over the court at The Pit.*
 
@@ -46,12 +46,11 @@ UNM hosted the Final Four at The Pit in 1983. It’s the last stage of the NCAA 
 
 For UNM, hosting the Final Four was a big deal on its own. The national champion was decided on the same court where the Lobos played their home games. The way it ended gave newspapers across the country a reason to write about what happened in Albuquerque, and it’s still one of the games The Pit is known for.
 
-## Modernization and Lasting Legacy
+## The Pit Today
 
-The Pit underwent major renovations in 2010. These improvements included updated seating, luxury suites, and modern facilities. The arena maintained its original underground design.
+When UNM renovated The Pit in 2010, it gave fans more room to get around and added new video boards and a Lobo store. UNM also gave fans a chance to put their names on paving stones near the entrance. After decades of people coming to games there, it gave some of those fans a way to leave their names on a place they’d helped make what it was.
 
-Today, The Pit continues to host UNM basketball games. It remains an important landmark for the university and the Albuquerque community.
-
+Fans who watched the Lobos at University Arena in 1966 walked in and looked down to see the court. Fans do the same thing today. The building has changed over the years, but that first view is something generations of Lobo fans have in common.
 
 ## Sources
 {: .essay-sources-heading}
@@ -69,13 +68,16 @@ Today, The Pit continues to host UNM basketball games. It remains an important l
 - *The Guide to New Mexico Architecture*. [“UNM Dreamstyle Arena (‘The Pit’).”](https://nmarchitectureguide.org/2020/07/27/unm-dreamstyle-arena-the-pit/) July 27, 2020.
 
 
+- UNM Athletics. [“Lobo Fans Become Part of The Pit Legacy.”](https://golobos.com/news/2010/07/27/209057634) July 27, 2010.
+- Carr, Steve. [“Ribbon Cutting Ceremony Set for The ‘New’ Pit.”](https://news.unm.edu/news/ribbon-cutting-ceremony-set-for-the-pit) UNM UCAM Newsroom, October 28, 2010.
+
 **Photo Credits**
 {: #photo-credits .essay-source-label}
 
 - Ray Cary, *Albuquerque Journal*. [University Arena excavation](https://www.abqjournal.com/opinion/progress-and-protest-in-new-mexico/3013878), July 1966.
 - UNM UCAM Newsroom. [*The Pit 1966*](https://news.unm.edu/file?fid=583f10592cfac21ebd85e59f), 1966.
 - Camerafiend. [*The Pit UNM 2003*](https://commons.wikimedia.org/wiki/File:The_Pit_UNM_2003.jpg), June 22, 2003. Wikimedia Commons, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/).
-- Photographer unidentified. [Confetti over the court at The Pit](https://mindtrip.ai/attraction/albuquerque-new-mexico/pit/at-Wdfnkp9P). Image via Mindtrip, cropped for this page.
+- The University of New Mexico. [Confetti over the court at The Pit](https://www.facebook.com/photo/?fbid=1074874874679780), posted March 8, 2025. UNM’s official Facebook page.
 
 <style>
 .page-wrap .container > :is(p, ul, ol, figure) {
@@ -106,14 +108,5 @@ Today, The Pit continues to host UNM basketball games. It remains an important l
 
 .page-wrap .container > p.essay-source-label {
   margin-bottom: 0.25rem;
-}
-
-.pit-confetti-photo {
-  display: block;
-  width: 100%;
-  height: auto;
-  aspect-ratio: 16 / 9;
-  object-fit: cover;
-  object-position: center 88%;
 }
 </style>
