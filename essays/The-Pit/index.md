@@ -28,7 +28,7 @@ The way it was built explains how it got its name. Crews put the roof up first a
 {% include images/carousel.html images=pit_photos headers=pit_photo_titles captions=pit_photo_credits id='pit-history-photos' %}
 
 
-## Architectural Innovation and Cultural Significance
+## Game Night at The Pit
 
 The Pit has a unique underground design. Its basketball court is approximately 37 feet below ground level. Architect Joe Boehning designed the building.
 
