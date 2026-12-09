@@ -100,8 +100,7 @@ Fans who watched the Lobos at University Arena in 1966 walked in and looked down
 .page-wrap .container > h2.essay-sources-heading,
 .page-wrap .container > p.essay-source-label,
 .page-wrap .container > p.essay-source-label + ul,
-.page-wrap .container > p.essay-source-label + ul li,
-.page-wrap .container > p.essay-source-label + ul a {
+.page-wrap .container > p.essay-source-label + ul :is(li, a, em, strong) {
   font-family: "Source Serif 4", Georgia, serif;
   font-size: 0.95rem;
 }
