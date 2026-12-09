@@ -14,9 +14,7 @@ start:        1966
 layout: essay
 ---
 
-When you walk into The Pit, you have to look down to see the court. It sits 37 feet below street level, with rows of seats rising around it. The roof went up before crews dug out the space underneath it. By the time UNM opened University Arena in 1966, the building already had the feature that would give it a better-known name.
-
-Within a decade, UNM was turning fans away because there weren’t enough seats. The university added a mezzanine and widened the concourse so more people could get around on game nights. Even with the extra room, the court stayed where it was. The arena could change quite a bit and still feel like The Pit.
+When you walk into The Pit, you have to look down to see the court. It sits 37 feet below street level, with rows of seats rising around it. The roof went up before crews dug out the space underneath it. By the time UNM opened University Arena in 1966, the building already had the feature that would give it a better-known name. Within a decade, UNM was turning fans away because there weren’t enough seats. The university added a mezzanine and widened the concourse so more people could get around on game nights. Even with the extra room, the court stayed where it was. The arena could change quite a bit and still feel like The Pit.
 
 ## Historical Background and Construction
 
