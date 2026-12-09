@@ -55,6 +55,12 @@ The Pit underwent major renovations in 2010. These improvements included updated
 Today, The Pit continues to host UNM basketball games. It remains an important landmark for the university and the Albuquerque community.
 
 
+## Archival Sources
+
+- Cary, Ray. [Photograph of the University Arena excavation](https://www.abqjournal.com/opinion/progress-and-protest-in-new-mexico/3013878). *Albuquerque Journal*, July 1966.
+- UNM UCAM Newsroom. [*The Pit 1966*](https://news.unm.edu/file?fid=583f10592cfac21ebd85e59f). Photograph, 1966.
+- [“The UNM Arena Expands…”](https://www.usmodernist.org/AIANM/AIANM-1976-11-12.pdf#page=11) *New Mexico Architecture*, November–December 1976, pp. 10–13. Digitized by USModernist.
+
 ## Sources for Verification
 - [University of New Mexico Athletics](https://golobos.com/)
 - [University of New Mexico Newsroom](https://news.unm.edu/)
