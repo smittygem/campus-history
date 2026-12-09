@@ -36,6 +36,10 @@ By the 1970s, so many people were coming to games that UNM had to turn fans away
 
 When the Lobos make a big play, it can get loud enough that you can barely hear the person sitting next to you.
 
+![UNM men’s basketball players pose with the Rio Grande Rivalry plaque on the court at The Pit](https://image.abqjournal.com/3175627.webp?croph=100.00&cropw=100.00&format=jpg&height=644&imageId=3175627&width=960&x=0.00&y=0.00)
+
+*UNM celebrates its win over New Mexico State at The Pit on December 5, 2026. Photo by Mike Sandoval, Albuquerque Journal.*
+
 ## The Final Four at The Pit
 
 UNM hosted the Final Four at The Pit in 1983. It’s the last stage of the NCAA basketball tournament, when four teams are left competing for the national title. Most people expected Houston to win the championship, but North Carolina State kept the game close. In the final seconds, Lorenzo Charles caught a teammate’s missed shot and dunked it, giving North Carolina State the title.
@@ -49,22 +53,24 @@ The Pit underwent major renovations in 2010. These improvements included updated
 Today, The Pit continues to host UNM basketball games. It remains an important landmark for the university and the Albuquerque community.
 
 
-## Archival Sources
+## Archival and General Sources
 
-- Cary, Ray. [Photograph of the University Arena excavation](https://www.abqjournal.com/opinion/progress-and-protest-in-new-mexico/3013878). *Albuquerque Journal*, July 1966.
-- UNM UCAM Newsroom. [*The Pit 1966*](https://news.unm.edu/file?fid=583f10592cfac21ebd85e59f). Photograph, 1966.
 - [“The UNM Arena Expands…”](https://www.usmodernist.org/AIANM/AIANM-1976-11-12.pdf#page=11) *New Mexico Architecture*, November–December 1976, pp. 10–14. Digitized by USModernist.
 - [“Wolfpack Upsets Cougars for Men’s Championship.”](https://ncaanewsarchive.s3.amazonaws.com/1983/19830406.pdf#page=3) *The NCAA News*, April 6, 1983, p. 3.
 - Wilbon, Michael. [“Last Dunk, Title Belong to State, 54–52.”](https://www.washingtonpost.com/archive/sports/1983/04/05/last-dunk-title-belong-to-state-54-52/e7bad914-3bcf-4799-a73a-b50f090a1dd9/) *The Washington Post* archive, April 1983.
 - United Press International. [“Cougars Title Dream Stuffed by Charles.”](https://dailyiowan.lib.uiowa.edu/DI/1983/di1983-04-05.pdf#page=9) *The Daily Iowan*, April 5, 1983, sec. B. Digitized by the University of Iowa.
 
-## Sources for Verification
 - UNM UCAM Newsroom. [“WisePies Arena – The Pit Celebrates 50th Anniversary.”](https://news.unm.edu/news/wisepies-arena-the-pit-celebrates-50th-anniversary) November 30, 2016.
-- [University of New Mexico Athletics](https://golobos.com/)
-- [University of New Mexico Newsroom](https://news.unm.edu/)
-- [The Guide to New Mexico Architecture](https://nmarchitectureguide.org/)
-- [NCAA](https://www.ncaa.com/)
+- UNM Athletics. [“Bob King.”](https://golobos.com/news/2014/01/01/gen-20140101221) January 1, 2014.
+- *The Guide to New Mexico Architecture*. [“UNM Dreamstyle Arena (‘The Pit’).”](https://nmarchitectureguide.org/2020/07/27/unm-dreamstyle-arena-the-pit/) July 27, 2020.
 
+
+## Photo Credits
+
+- Ray Cary, *Albuquerque Journal*. [University Arena excavation](https://www.abqjournal.com/opinion/progress-and-protest-in-new-mexico/3013878), July 1966.
+- UNM UCAM Newsroom. [*The Pit 1966*](https://news.unm.edu/file?fid=583f10592cfac21ebd85e59f), 1966.
+- Camerafiend. [*The Pit UNM 2003*](https://commons.wikimedia.org/wiki/File:The_Pit_UNM_2003.jpg), June 22, 2003. Wikimedia Commons, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/).
+- Mike Sandoval, *Albuquerque Journal*. [UNM with the Rio Grande Rivalry plaque](https://www.abqjournal.com/sports/emptying-the-notebook-hudsons-double-double-helped-snap-rivalry-skid-vs-physical-aggies/3175623), December 5, 2026.
 
 <style>
 .page-wrap .container > :is(p, ul, ol, figure) {
