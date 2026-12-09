@@ -38,7 +38,7 @@ The seating sections are steep and close to the court. This helps create a loud 
      Keep it centered, not floated. -->
 
 
-Explain what the document says, what it does not say, and how it fits the story. A source you actually read and explain is worth more than three you only mention.
+
 
 ## National Recognition and Athletic Achievement
 
