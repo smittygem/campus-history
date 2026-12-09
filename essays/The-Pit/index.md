@@ -22,9 +22,9 @@ The Pit was built in 1966 because UNM needed a larger basketball facility. Coach
 
 The arena officially opened on December 1, 1966. Construction cost approximately $1.4 million. It originally held 14,831 spectators. The building was originally called University Arena.
 
-<!-- Full-width figure. This is the default for any landscape photo wider than about 700px.
-     image-path is just the filename: upload your images into this essay's folder,
-     next to index.md. -->
+![Excavation at the University Arena construction site in 1966](https://image.abqjournal.com/3013887.webp?format=jpg&height=548&imageId=3013887&width=960)
+
+*Photo credit: Ray Cary, [Albuquerque Journal](https://www.abqjournal.com/opinion/progress-and-protest-in-new-mexico/3013878), July 1966.*
 
 
 ## Architectural Innovation and Cultural Significance
