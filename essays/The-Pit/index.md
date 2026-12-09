@@ -67,3 +67,10 @@ Today, The Pit continues to host UNM basketball games. It remains an important l
 - [University of New Mexico Newsroom](https://news.unm.edu/)
 - [The Guide to New Mexico Architecture](https://nmarchitectureguide.org/)
 - [NCAA](https://www.ncaa.com/)
+
+
+<style>
+.page-wrap .container > :is(p, ul, ol, figure) {
+  font-size: clamp(1.206rem, 1.8vw, 1.467rem);
+}
+</style>
