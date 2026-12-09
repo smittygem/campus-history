@@ -30,16 +30,11 @@ The way it was built explains how it got its name. Crews put the roof up first a
 
 ## Game Night at The Pit
 
-The Pit has a unique underground design. Its basketball court is approximately 37 feet below ground level. Architect Joe Boehning designed the building.
+The seats at The Pit are steep, so even from higher up, the court still feels close. When the stands are full, the noise comes from every side of the court.
 
-The seating sections are steep and close to the court. This helps create a loud atmosphere during basketball games. The arena became a popular location for students and Albuquerque residents.
+By the 1970s, so many people were coming to games that UNM had to turn fans away. The university added about 2,300 seats, but the concourse was already too narrow for the crowds. UNM widened it and added six concession stands and four restrooms. The extra seats got more fans through the doors, and the wider concourse gave them room to move around once they were inside.
 
-<!-- Portrait documents are the exception to the full-width rule. A tall scan at 100%
-     is over 1200px tall and swallows the screen, so center it and leave it near 55%.
-     Keep it centered, not floated. -->
-
-
-
+When the Lobos make a big play, it can get loud enough that you can barely hear the person sitting next to you.
 
 ## National Recognition and Athletic Achievement
 
@@ -60,7 +55,7 @@ Today, The Pit continues to host UNM basketball games. It remains an important l
 
 - Cary, Ray. [Photograph of the University Arena excavation](https://www.abqjournal.com/opinion/progress-and-protest-in-new-mexico/3013878). *Albuquerque Journal*, July 1966.
 - UNM UCAM Newsroom. [*The Pit 1966*](https://news.unm.edu/file?fid=583f10592cfac21ebd85e59f). Photograph, 1966.
-- [“The UNM Arena Expands…”](https://www.usmodernist.org/AIANM/AIANM-1976-11-12.pdf#page=11) *New Mexico Architecture*, November–December 1976, pp. 10–13. Digitized by USModernist.
+- [“The UNM Arena Expands…”](https://www.usmodernist.org/AIANM/AIANM-1976-11-12.pdf#page=11) *New Mexico Architecture*, November–December 1976, pp. 10–14. Digitized by USModernist.
 
 ## Sources for Verification
 - UNM UCAM Newsroom. [“WisePies Arena – The Pit Celebrates 50th Anniversary.”](https://news.unm.edu/news/wisepies-arena-the-pit-celebrates-50th-anniversary) November 30, 2016.
