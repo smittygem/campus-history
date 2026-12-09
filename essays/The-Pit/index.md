@@ -18,9 +18,9 @@ The Pit is a big part of what Lobos take pride in. When you walk in, the court i
 
 ## How The Pit Got Its Name
 
-The Pit was built in 1966 because UNM needed a larger basketball facility. Coach Bob King helped increase the popularity of basketball at the university during the 1960s. The team previously played at Johnson Gym.
+Before The Pit opened, the Lobos played at Johnson Gym. Attendance doubled in Bob King’s first three years as coach, and UNM needed a bigger place for people to watch the team play. The new building, officially called University Arena, could hold nearly 15,000 spectators. It opened on December 1, 1966, when the Lobos played Abilene Christian.
 
-The arena officially opened on December 1, 1966. Construction cost approximately $1.4 million. It originally held 14,831 spectators. The building was originally called University Arena.
+The way it was built explains how it got its name. Crews put the roof up first and then dug out about 55,000 cubic yards of dirt underneath it. That put the court 37 feet below street level, with the seats rising around it. When you see how far down the court is, it makes sense that people started calling it The Pit.
 
 {% assign pit_photos = 'https://image.abqjournal.com/3013887.webp?format=jpg&height=548&imageId=3013887&width=960|https://iprsoftwaremedia.com/175/files/201610/583f10592cfac21ebd85e59f_Pit%201966/Pit%201966_b26d22a1-ea58-4095-9b95-ed1289ef4983-prv.jpg?v=b26d22a1-ea58-4095-9b95-ed1289ef4983|https://upload.wikimedia.org/wikipedia/commons/f/fe/The_Pit_UNM_2003.jpg' | split: '|' %}
 {% assign pit_photo_titles = 'Excavation, July 1966|Inside the arena, 1966|The Pit exterior, 2003' | split: '|' %}
