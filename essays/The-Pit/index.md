@@ -14,7 +14,7 @@ start:        1966
 layout: essay
 ---
 
-When you walk into The Pit for a Lobo game, you look down to see the court. It sits 37 feet below street level, with rows of seats rising steeply around it. [Ray Cary’s July 1966 photograph](https://www.abqjournal.com/opinion/progress-and-protest-in-new-mexico/3013878) shows the excavation before fans ever filled those seats. UNM opened the building that year as University Arena, but the sunken court explains why people call it The Pit. That same court went on to host the 1983 men’s Final Four. [UNM Newsroom](https://news.unm.edu/news/wisepies-arena-the-pit-celebrates-50th-anniversary)
+The Pit is a basketball arena at the University of New Mexico in Albuquerque. It opened in 1966 and is known for its underground design. The arena has hosted major basketball events, including the 1983 NCAA Final Four. Today, it remains an important part of UNM's history.
 
 ## Historical Background and Construction
 
