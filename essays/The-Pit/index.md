@@ -69,4 +69,8 @@ Today, The Pit continues to host UNM basketball games. It remains an important l
 .page-wrap .container > :is(p, ul, ol, figure) {
   font-size: clamp(1.206rem, 1.8vw, 1.467rem);
 }
+
+.page-wrap .container > h2 {
+  border-left-color: #ba0c2f;
+}
 </style>
