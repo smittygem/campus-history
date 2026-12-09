@@ -38,11 +38,9 @@ When the Lobos make a big play, it can get loud enough that you can barely hear 
 
 ## The Final Four at The Pit
 
-The Pit was expanded in 1975 to accommodate more spectators. In 1983, it hosted the NCAA Men's Basketball Final Four.
+UNM hosted the Final Four at The Pit in 1983. It’s the last stage of the NCAA basketball tournament, when four teams are left competing for the national title. Most people expected Houston to win the championship, but North Carolina State kept the game close. In the final seconds, Lorenzo Charles caught a teammate’s missed shot and dunked it, giving North Carolina State the title.
 
-North Carolina State defeated the University of Houston in the championship game. Lorenzo Charles scored the winning basket in the final seconds. The game became an important moment in college basketball history.
-
-Hosting the tournament brought national attention to Albuquerque and UNM.
+For UNM, hosting the Final Four was a big deal on its own. The national champion was decided on the same court where the Lobos played their home games. The way it ended gave newspapers across the country a reason to write about what happened in Albuquerque, and it’s still one of the games The Pit is known for.
 
 ## Modernization and Lasting Legacy
 
@@ -56,6 +54,9 @@ Today, The Pit continues to host UNM basketball games. It remains an important l
 - Cary, Ray. [Photograph of the University Arena excavation](https://www.abqjournal.com/opinion/progress-and-protest-in-new-mexico/3013878). *Albuquerque Journal*, July 1966.
 - UNM UCAM Newsroom. [*The Pit 1966*](https://news.unm.edu/file?fid=583f10592cfac21ebd85e59f). Photograph, 1966.
 - [“The UNM Arena Expands…”](https://www.usmodernist.org/AIANM/AIANM-1976-11-12.pdf#page=11) *New Mexico Architecture*, November–December 1976, pp. 10–14. Digitized by USModernist.
+- [“Wolfpack Upsets Cougars for Men’s Championship.”](https://ncaanewsarchive.s3.amazonaws.com/1983/19830406.pdf#page=3) *The NCAA News*, April 6, 1983, p. 3.
+- Wilbon, Michael. [“Last Dunk, Title Belong to State, 54–52.”](https://www.washingtonpost.com/archive/sports/1983/04/05/last-dunk-title-belong-to-state-54-52/e7bad914-3bcf-4799-a73a-b50f090a1dd9/) *The Washington Post* archive, April 1983.
+- United Press International. [“Cougars Title Dream Stuffed by Charles.”](https://dailyiowan.lib.uiowa.edu/DI/1983/di1983-04-05.pdf#page=9) *The Daily Iowan*, April 5, 1983, sec. B. Digitized by the University of Iowa.
 
 ## Sources for Verification
 - UNM UCAM Newsroom. [“WisePies Arena – The Pit Celebrates 50th Anniversary.”](https://news.unm.edu/news/wisepies-arena-the-pit-celebrates-50th-anniversary) November 30, 2016.
