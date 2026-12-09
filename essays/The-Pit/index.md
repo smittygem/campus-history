@@ -36,9 +36,9 @@ By the 1970s, so many people were coming to games that UNM had to turn fans away
 
 When the Lobos make a big play, it can get loud enough that you can barely hear the person sitting next to you.
 
-![Fans light up The Pit with their phones during a UNM basketball game](https://image.abqjournal.com/3007227.webp?format=jpg&height=640&imageId=3007227&width=960)
+![Red and white confetti falls over people gathered on the basketball court at The Pit](https://d3fphkxyf5o5bm.cloudfront.net/image-resize/format%3Dwebp%2Cw%3D720/QwRY54Li1HMwD7oNfpaRURFDLCfQKtRRteEe99lgiG){: .pit-confetti-photo}
 
-*Fans light up The Pit during UNM’s game against George Washington on March 22, 2026. Photo by Mike Sandoval, Albuquerque Journal.*
+*Red and white confetti falls over the court at The Pit.*
 
 ## The Final Four at The Pit
 
@@ -75,7 +75,7 @@ Today, The Pit continues to host UNM basketball games. It remains an important l
 - Ray Cary, *Albuquerque Journal*. [University Arena excavation](https://www.abqjournal.com/opinion/progress-and-protest-in-new-mexico/3013878), July 1966.
 - UNM UCAM Newsroom. [*The Pit 1966*](https://news.unm.edu/file?fid=583f10592cfac21ebd85e59f), 1966.
 - Camerafiend. [*The Pit UNM 2003*](https://commons.wikimedia.org/wiki/File:The_Pit_UNM_2003.jpg), June 22, 2003. Wikimedia Commons, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/).
-- Mike Sandoval, *Albuquerque Journal*. [Fans light up The Pit during UNM–George Washington](https://www.abqjournal.com/sports/unm-revs-up-in-the-second-half-and-rolls-past-george-washington-in-the-nit/3006972), March 22, 2026.
+- Photographer unidentified. [Confetti over the court at The Pit](https://mindtrip.ai/attraction/albuquerque-new-mexico/pit/at-Wdfnkp9P). Image via Mindtrip, cropped for this page.
 
 <style>
 .page-wrap .container > :is(p, ul, ol, figure) {
@@ -106,5 +106,14 @@ Today, The Pit continues to host UNM basketball games. It remains an important l
 
 .page-wrap .container > p.essay-source-label {
   margin-bottom: 0.25rem;
+}
+
+.pit-confetti-photo {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  object-position: center 88%;
 }
 </style>
