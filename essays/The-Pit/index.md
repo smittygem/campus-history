@@ -1,6 +1,7 @@
 ---
 
 title: The Pit
+header-subtitle: How a sunken basketball court became a UNM landmark
 author: Gemma Gabriella Smith
 category: Athletics                 
 header-image: the-pit.png   
