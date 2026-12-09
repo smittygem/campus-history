@@ -16,7 +16,7 @@ layout: essay
 
 The Pit is a big part of what Lobos take pride in. When you walk in, the court is 37 feet below street level, and the seats rise steeply around it. That’s part of what makes watching a game there different from watching one in most basketball arenas. When UNM opened University Arena in 1966, it needed a bigger home for Lobo basketball. Within a decade, the university was already turning fans away. The plans for the expansion show how UNM made room for more people while keeping the sunken court that made the arena stand out in the first place.
 
-## How The Pit Got Its Name
+## How The Pit Got It's Name
 
 Before The Pit opened, the Lobos played at Johnson Gym. Attendance doubled in Bob King’s first three years as coach, and UNM needed a bigger place for people to watch the team play. The new building, officially called University Arena, could hold nearly 15,000 spectators. It opened on December 1, 1966, when the Lobos played Abilene Christian.
 
