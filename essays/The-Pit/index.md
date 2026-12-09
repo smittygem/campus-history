@@ -93,11 +93,18 @@ Today, The Pit continues to host UNM basketball games. It remains an important l
 .page-wrap .container > h2.essay-sources-heading {
   border-left: 0;
   padding-left: 0;
-  font-size: 1.5rem;
+}
+
+.page-wrap .container > h2.essay-sources-heading,
+.page-wrap .container > p.essay-source-label,
+.page-wrap .container > p.essay-source-label + ul,
+.page-wrap .container > p.essay-source-label + ul li,
+.page-wrap .container > p.essay-source-label + ul a {
+  font-family: "Source Serif 4", Georgia, serif;
+  font-size: 0.95rem;
 }
 
 .page-wrap .container > p.essay-source-label {
-  font-size: 1rem;
   margin-bottom: 0.25rem;
 }
 </style>
